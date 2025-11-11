@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://dbyrtjs0ruycc"]
+
+[ext_resource type="PackedScene" uid="uid://ce3xngesk7jhm" path="res://buildings/water_pump.tscn" id="1_ge3gn"]
+
+[node name="PlotSlot" type="Button"]
+
+[node name="WaterPump" parent="." instance=ExtResource("1_ge3gn")]
+visible = false
+position = Vector2(4, -1)
+scale = Vector2(0.121094, 0.113281)
+frame_progress = 0.313617

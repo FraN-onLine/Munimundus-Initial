@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Card" load_steps=5 format=3 uid="uid://duoos3kyw3nqn"]
+
+[ext_resource type="PackedScene" uid="uid://bqm70kqfbgpnd" path="res://disasters/blackout.tscn" id="1_ndwti"]
+[ext_resource type="Script" uid="uid://bsesgdbmuhudn" path="res://cards/card.gd" id="1_nng0f"]
+[ext_resource type="Texture2D" uid="uid://bvlj40gpqyi1w" path="res://Assets/cards/Card-back-temp.png" id="2_8d7o3"]
+[ext_resource type="Texture2D" uid="uid://0dso6e31fw1j" path="res://Assets/cards/Lightning Strike Card Var2.png" id="4_ndwti"]
+
+[resource]
+script = ExtResource("1_nng0f")
+id = 9
+name = "BlackOutBurst"
+description = ""
+type = "Disaster"
+texture_face_up = ExtResource("4_ndwti")
+texture_face_down = ExtResource("2_8d7o3")
+cost = 1
+card_frequency = 0
+disaster_scene = ExtResource("1_ndwti")
+metadata/_custom_type_script = "uid://bsesgdbmuhudn"
